@@ -16,6 +16,7 @@ systems can collaborate on one long-running flow of eleven steps.
 | [[Scope of the Onboarding API]] | What the API covers, who provides and consumes it |
 | [[Central Design Decisions]] | The stateful pipeline, naming, security, and error model |
 | [[The Onboarding Pipeline]] | The eleven steps, endpoint by endpoint |
+| [[Use Cases]] | The two onboarding use cases the API is designed around |
 | [[Regulatory Mapping]] | Which step satisfies which regulation |
 | [[Use of this spec]] | Session lifecycle, integration patterns, error handling |
 | [[Appendix]] | Glossary, references, external standards |
