@@ -7,7 +7,7 @@ returns an immutable `processId`. Every subsequent step addresses that process
 at `/onboarding/{processId}/...`.
 
 Rationale:
-* Onboarding is long-running and interruptible — a customer may leave and
+* Onboarding is long-running and interruptible; a customer may leave and
   resume, and several steps depend on asynchronous back-end work (video
   identification, sanction screening).
 * A single correlation ID (`processId`) ties together consent, audit, and the
@@ -20,7 +20,7 @@ Steps 2–7, 9 and 10 use **`PUT`** on a named sub-resource and echo the stored
 representation back in the `200` response. `PUT` is chosen deliberately: each
 step is a *replace* of that step's data, which makes retries idempotent and lets
 the customer revise an earlier step without side effects. Steps 8 (background
-checks) and 11 (metadata) are read-only **`GET`**s — their content is produced
+checks) and 11 (metadata) are read-only **`GET`**s; their content is produced
 by back-end systems, not submitted by the client.
 
 ## Step ordering and gating

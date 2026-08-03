@@ -2,7 +2,7 @@
 
 ## Purpose
 The Onboarding API standardizes the **digital establishment of a customer
-relationship** (Kundenbeziehung) with a financial institution — from the first
+relationship** (Kundenbeziehung) with a financial institution, from the first
 click on a landing page through to a provisioned core-banking customer and
 account. It models onboarding as a single, resumable server-side process
 identified by a `processId`, so that a front end (web or mobile) and back-end
@@ -18,7 +18,7 @@ compliance systems can collaborate on one long-running flow.
   (customer ID, IBAN, card-issuance status, document archive reference).
 
 ## Out of scope
-* **Post-onboarding servicing** — payments, cards, portfolio, and account
+* **Post-onboarding servicing**: payments, cards, portfolio, and account
   information once the relationship exists.
 * **The OAuth 2.1 / FAPI 2.0 authorization server itself.** This API records the
   *result* of consent (`grantedScopes`, `consentId`) but does not issue tokens.

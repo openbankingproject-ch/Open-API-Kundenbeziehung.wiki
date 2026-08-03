@@ -9,7 +9,7 @@ An easy-to-read rendering of the API is available via the Swagger editor:
 * `src/onboardingAPI.yaml` and `src/components/**` are the **canonical**, split
   sources. Edit these.
 * `onboardingAPI.yaml` at the repo root is the **bundled** single-file artifact
-  used by consumers and renderers. Treat it as generated — do not hand-edit.
+  used by consumers and renderers. Treat it as generated; do not hand-edit.
 
 ## Session lifecycle
 1. Create a process (Step 1) and store the returned `processId` client-side.
@@ -23,8 +23,8 @@ An easy-to-read rendering of the API is available via the Swagger editor:
    of `completed` or `failed` ends the process.
 
 ## Error handling
-* `400` — the payload failed validation (`standard400`). Correct and re-`PUT`.
-* `404` — unknown `processId` (`standard404`); the session may have expired.
+* `400`: the payload failed validation (`standard400`). Correct and re-`PUT`.
+* `404`: unknown `processId` (`standard404`); the session may have expired.
 * Read-only steps (`GET`) return `404` only.
 
 ---

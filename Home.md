@@ -1,6 +1,6 @@
 # Onboarding API (Kundenbeziehung)
 
-Reference documentation for the **FAPI 2.0 Digital Banking Onboarding API** — the
+Reference documentation for the **FAPI 2.0 Digital Banking Onboarding API**, the
 digital establishment of a customer relationship (Kundenbeziehung), from the
 first click on a landing page through to a provisioned core-banking customer and
 account.
