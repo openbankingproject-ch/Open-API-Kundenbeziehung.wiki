@@ -2,13 +2,13 @@
 
 The onboarding pipeline is designed around **two concrete use cases**. Both
 reuse customer data that already exists at a source bank (**Bank A**) to
-establish a *new* relationship at a target institution — the core promise of a
+establish a *new* relationship at a target institution, the core promise of a
 cross-industry (`branchenübergreifend`) customer relationship. They run the
 identical process and endpoints; they differ only in the **requesting
 institution**, the **product catalogue**, the **OAuth scopes** requested, and
 **one collection step**.
 
-| | Use Case 1 — Bank Onboarding | Use Case 2 — Life Insurance |
+| | Use Case 1: Bank Onboarding | Use Case 2: Life Insurance |
 | --- | --- | --- |
 | Requesting institution | Bank B | Insurance Company |
 | Data provider (source) | Bank A | Bank A |
@@ -36,7 +36,7 @@ kyc:backgroundChecks:write  contract:write_detailed
 Additional scopes are added on top of this baseline depending on the use case
 and the products the customer selects (see below).
 
-## Use Case 1 — Bank Onboarding
+## Use Case 1: Bank Onboarding
 
 > *Opening an account at Bank B using data from Bank A.*
 
@@ -53,7 +53,7 @@ account.
   the MiFID II suitability assessment (financial-profile step).
 * **Collection step:** the standard base-data / financial-profile collection.
 
-## Use Case 2 — Life Insurance (Lebensversicherung abschliessen)
+## Use Case 2: Life Insurance (Lebensversicherung abschliessen)
 
 > *Applying for life insurance using bank data.*
 
@@ -75,9 +75,9 @@ insurer must request health data.
 ## Why two use cases
 
 The two use cases show that the *same* standardized onboarding process serves
-more than one industry. The regulated sequence — consent, self-declaration,
+more than one industry. The regulated sequence, consent, self-declaration,
 identity verification, AML/background checks, contract acceptance and qualified
-signature — is invariant; only the product catalogue, the consented data scopes
+signature, is invariant; only the product catalogue, the consented data scopes
 and one domain-specific data step change. This is exactly the reuse a common,
 cross-industry API is meant to enable: a customer's verified data at one
 institution becomes, with consent, the on-ramp to a service at another.
