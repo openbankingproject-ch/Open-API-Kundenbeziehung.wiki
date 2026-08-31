@@ -25,4 +25,4 @@ systems can collaborate on one long-running flow of eleven steps.
 
 An easy-to-read rendering of the API:
 
-* [Onboarding API in Swagger editor](https://raw.githubusercontent.com/openbankingproject-ch/Open-API-Kundenbeziehung/refs/heads/alpha/onboardingAPI.yaml)
+* [Onboarding API in Swagger editor](https://editor.swagger.io/?url=https://raw.githubusercontent.com/openbankingproject-ch/Open-API-Kundenbeziehung/refs/heads/alpha/onboardingAPI.yaml)
